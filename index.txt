@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>経済基礎演習Ⅱ 連絡・案内ページ</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #333;
+    }
+    .course-meta {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+    h1 {
+      border-bottom: 2px solid #333;
+      padding-bottom: 8px;
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+    .item {
+      margin-bottom: 24px;
+      padding: 16px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+    .date {
+      font-weight: bold;
+      color: #555;
+      font-size: 0.9rem;
+    }
+    .title {
+      font-weight: bold;
+      margin: 4px 0 8px;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="course-meta">担当教員：湯淺豊生</div>
+  <h1>経済基礎演習Ⅱ 連絡・案内</h1>
+
+  <!-- レポート提出用フォームの案内 -->
+  <div class="item">
+    <div class="date">2026年12月15日</div>
+    <div class="title">レポート提出用Googleフォーム</div>
+    <p>レポートの提出は以下のフォームから行ってください。</p>
+    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSfQv3JH2JzBMAiBf1rBSDnX40HbiD4zWUi5svrgK-gzDJOk_A/viewform?usp=publish-editor" target="_blank">▶ レポート提出フォームを開く</a></p>
+  </div>
+
+  <!-- 追加の連絡事項がある場合は、この <div class="item"> ブロックをコピーして増やしてください -->
+
+</body>
+</html>
